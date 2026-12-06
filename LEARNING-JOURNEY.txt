@@ -1,27 +1,28 @@
-رحلتي في تعلم Git و GitHub  
+My Journey in Learning Git and GitHub
 
+In this course, I learned Git and GitHub from scratch.
 
-اول سيشن:
-اتعلمت يعني ايه Git وليه بنستخدمه. Git بيساعدنا نحفظ نسخ من المشروع بتاعنا، عشان نقدر نرجع لاي نسخة قديمة في اي وقت. واتعلمت الفرق بين Git و GitHub. ال Git هو الاداة اللي على اللاب توب، وال GitHub هو الموقع اللي بنحفظ عليه مشاريعنا اونلاين.
+First Session:
+I learned what Git is and why we use it. Git helps us save versions of our project, so we can go back to any old version at any time. I also learned the difference between Git and GitHub. Git is the tool on the laptop, and GitHub is the website where we save our projects online.
 
-بعد كده:
-اتعلمت ازاي اعمل اكونت على GitHub، واظبط البروفايل بتاعي، واحط صورة وبايو. واتعلمت كمان ازاي اعمل ريبو جديد.
+After that:
+I learned how to create an account on GitHub, set up my profile, add a picture and a bio. I also learned how to create a new repo.
 
-بعدين اتعلمت اوامر Git الاساسية:
-- git init: عشان ابدأ مشروع Git جديد
-- git status: عشان اشوف التغييرات
-- git add: عشان اضيف الملفات
-- git commit -m "message": عشان احفظ نسخة
-- git push: عشان ارفع شغلي على GitHub
-- git pull: عشان انزل اخر شغل من GitHub
-- git clone: عشان انسخ ريبو على اللاب توب
+Then I learned the basic Git commands:
+- git init: to start a new Git project
+- git status: to see the changes
+- git add: to add the files
+- git commit -m "message": to save a version
+- git push: to upload my work to GitHub
+- git pull: to download the latest work from GitHub
+- git clone: to copy a repo to the laptop
 
-بعد كده اتعلمت ال Branches:
-ال Branch زي نسخة من المشروع بنشتغل فيها من غير ما نبوظ الكود الاساسي. اتعلمت git branch و git checkout و git switch. واتعلمت ازاي ادمج ال Branches مع بعض ب git merge.
+After that, I learned Branches:
+A Branch is like a copy of the project where we work without breaking the main code. I learned git branch, git checkout, and git switch. And I learned how to merge Branches together with git merge.
 
-بعدين اتعلمنا ال Merge Conflict:
-الكونفليكت بيحصل لما اتنين يعدلوا نفس السطر في نفس الملف. Git مش بيعرف يختار الصح، فاحنا لازم نفتح الملف ونختار الكود الصح ونشيل علامات الكونفليكت، وبعدين نعمل add و commit و push 
+Then we learned Merge Conflict:
+A conflict happens when two people edit the same line in the same file. Git does not know which one is correct, so we have to open the file and choose the correct code and remove the conflict marks, and then do add, commit, and push again. 
 
-في الاخر اتعلمت Fork و Pull Request وازاي اشتغل مع تيم على نفس المشروع باستخدام GitHub.
+In the end, I learned Fork and Pull Request and how to work with a team on the same project using GitHub.
 
-الكورس ده خلاني افهم المطورين الحقيقيين بيشتغلوا ازاي مع بعض، ودلوقتي اقدر اعمل ريبو بنفسي وارفع شغلي على GitHub لوحدي.
+This course made me understand how real developers work together, and now I can create a repo by myself and upload my work to GitHub alone.
