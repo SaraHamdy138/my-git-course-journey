@@ -1,6 +1,6 @@
 #  My Git Course Journey
 
-Welcome to my first personal repository for the **IEEE NUB - Git & GitHub Course** 🚀
+Welcome to my first personal repository for the **IEEE NUB - Git & GitHub Course** 
 
 ##  What is inside this repository?
 
